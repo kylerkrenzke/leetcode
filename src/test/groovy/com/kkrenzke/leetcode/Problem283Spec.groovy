@@ -6,12 +6,13 @@ class Problem283Spec extends Specification {
     def problem283 = new Problem283()
 
     def 'should move all zeros to right preserving order' (int[] nums, int[] expected) {
-        given: "an array of nums $nums"
+        given: 'an array of numbers'
+        nums
 
-        when: 'call move zeroes on nums'
+        when: 'moveZeroes is called'
         problem283.moveZeroes(nums)
 
-        then: "nums matches expected $expected"
+        then: 'the array matches they expected array'
         nums == expected
 
         where:
